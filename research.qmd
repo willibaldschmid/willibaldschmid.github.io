@@ -18,18 +18,19 @@ title: "Publications"
 
 
 
+
 ::: publication-entry
 **Executive Constraints and Focal Points: Facilitators of Democratic Breakdowns Led by Incumbents versus Non-incumbents, 1789-2020.**\
 With Vilde Lunnan Djuve, Carl Henrik Knutsen, and Svend-Erik Skaaning\
-*Democratization*, Forthcoming.\
-
+*Democratization*, 2026.\
+[\[Paper\]](https://www.tandfonline.com/doi/full/10.1080/13510347.2026.2758247){.btn .btn-sm .btn-outline-primary}
 :::
 
 ::: publication-entry
 **The Price of Incompetence: Security Failures and Selective Accountability in Autocracies.**\
 With Austin S. Matthews\
-*Journal of Conflict Resolution*, Forthcoming.\
-
+*Journal of Conflict Resolution*, 2026.\
+[\[Paper\]](https://journals.sagepub.com/doi/10.1177/00220027261499221){.btn .btn-sm .btn-outline-primary} [\[Replication materials\]](https://dataverse.harvard.edu/dataset.xhtml;jsessionid=0a164a4b909d6c9beaf03a0b9b44?persistentId=doi%3A10.7910%2FDVN%2F3LEZEC){.btn .btn-sm .btn-outline-secondary}
 :::
 
 ::: publication-entry
