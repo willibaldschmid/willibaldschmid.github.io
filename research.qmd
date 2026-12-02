@@ -16,7 +16,11 @@ title: "Publications"
 ```
 
 
-
+::: publication-entry
+**Monuments of might: Symbolic political structures across the world.**\
+With Haakon Gjerløw, Felix Haas, and Carl Henrik Knutsen\
+*Perspectives on Politics*, Forthcoming.\
+:::
 
 
 ::: publication-entry
